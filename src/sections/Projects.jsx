@@ -9,7 +9,7 @@ const projects = [
     title: "Regenerative Rocket Engine",
     description: "CAD + thermal-fluid simulations of a regen-cooled rocket engine.",
     link: "/projects/rocket-engine",
-    image: "/placeholder.jpeg",
+    image: "/rocketbackground.jpg",
   },
   {
     title: "MAESTRO: Mars Rotorcraft Planner",
