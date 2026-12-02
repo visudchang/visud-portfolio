@@ -17,6 +17,13 @@ const projects = [
     link: "/projects/MAESTRO",
     image: "/MAESTRO cover.png",
   },
+  {
+    title: "Jupiter Velocity Fields",
+    description:
+      "Comparing Hubble and James Webb observations to map winds in Jupiter’s Oval BA vortex.",
+    link: "/projects/jupiter-velocity-fields",
+    image: "/jupiter-velocity-fields-cover.jpeg",
+  },
 ];
 
 export default function Projects() {
