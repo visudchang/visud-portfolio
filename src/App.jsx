@@ -6,6 +6,7 @@ import Contact from './sections/Contact'
 import MissionSimulator from './projects/mission-sim'
 import RocketEngine from './projects/rocket-engine'
 import MAESTRO from './projects/MAESTRO'
+import JupiterVelocityFields from './projects/jupiter-velocity-fields'
 
 function Navbar() {
   return (
@@ -84,6 +85,7 @@ export default function App() {
         <Route path="/projects/mission-sim" element={<MissionSimulator />} />
         <Route path="/projects/rocket-engine" element={<RocketEngine />} />
         <Route path="/projects/MAESTRO" element={<MAESTRO />} />
+        <Route path="/projects/jupiter-velocity-fields" element={<JupiterVelocityFields />} />
       </Routes>
     </Router>
   )
