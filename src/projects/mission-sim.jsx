@@ -1,12 +1,12 @@
 export default function MissionSimulator() {
   return (
-    <div className="bg-zinc-900 text-white px-6 py-10 shadow-lg space-y-10 w-full">
-      <h2 className="text-5xl font-bold text-blue-300">Mission Simulator</h2>
+    <article className="paper">
+      <h1>Mission Simulator</h1>
 
       {/* Intro + Demo Video side-by-side with balanced height */}
       <div className="grid md:grid-cols-2 gap-10 items-start">
         {/* Left: Text */}
-        <div className="pt-20 text-[1.15rem] leading-[2.1rem] md:min-h-[360px]">
+        <div className="space-y-4">
           <p className="mb-4">
             The Mission Simulator is a spacecraft telemetry and mission control system I designed to emulate real-world mission operations. It connects a hardware IMU sensor to a software ground station via TCP/LoRa and provides a live visual interface to monitor and control a virtual satellite.
           </p>
@@ -17,10 +17,10 @@ export default function MissionSimulator() {
 
         {/* Right: Video + Links */}
         <div className="flex flex-col items-center space-y-4">
-          <h3 className="text-xl font-bold text-blue-300">Demo Video</h3>
+          <h3>Demo Video</h3>
           <div className="w-full max-w-[720px] aspect-video">
             <iframe
-              className="w-full h-full rounded-md border border-zinc-700"
+              className="w-full h-full"
               src="https://www.youtube.com/embed/lAbYO24wM9Q"
               title="Mission Simulator Demo"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -32,7 +32,7 @@ export default function MissionSimulator() {
               href="https://github.com/visudchang/mission-sim"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-blue-400 hover:underline"
+
             >
               View the source code on GitHub
             </a>
@@ -44,7 +44,7 @@ export default function MissionSimulator() {
 
 
       <div className="space-y-3">
-        <h3 className="text-xl font-bold text-blue-300">Motivation</h3>
+        <h3>Motivation</h3>
         <ul className="list-disc list-inside space-y-1">
           <li>Designing a real-time command and telemetry loop</li>
           <li>Simulating orbital mechanics and maneuvers</li>
@@ -57,7 +57,7 @@ export default function MissionSimulator() {
       </div>
 
       <div className="space-y-3">
-        <h3 className="text-xl font-bold text-blue-300">Key Features</h3>
+        <h3>Key Features</h3>
         <div className="grid md:grid-cols-2 gap-6">
           <ul className="list-disc list-inside space-y-1">
             <li>Live telemetry feed from BNO055 IMU via LoRa or serial</li>
@@ -73,7 +73,7 @@ export default function MissionSimulator() {
       </div>
 
       <div className="space-y-3">
-        <h3 className="text-xl font-bold text-blue-300">System Architecture</h3>
+        <h3>System Architecture</h3>
         <div className="grid md:grid-cols-2 gap-6">
           <ul className="list-disc list-inside space-y-1">
             <li>ESP32 microcontroller with BNO055 IMU</li>
@@ -90,7 +90,7 @@ export default function MissionSimulator() {
 
       <div className="grid md:grid-cols-2 gap-6 pt-4">
         <div className="space-y-2">
-          <h3 className="text-xl font-bold text-blue-300">What I Learned</h3>
+          <h3>What I Learned</h3>
           <ul className="list-disc list-inside space-y-1">
             <li>Integrating IMUs with microcontrollers</li>
             <li>Streaming telemetry over TCP and LoRa</li>
@@ -101,7 +101,7 @@ export default function MissionSimulator() {
         </div>
 
         <div className="space-y-2">
-          <h3 className="text-xl font-bold text-blue-300">Technologies Used</h3>
+          <h3>Technologies Used</h3>
           <ul className="list-disc list-inside space-y-1">
             <li>Frontend: React, Tailwind CSS, Vite</li>
             <li>Backend: Python (Flask, Poliastro, PySerial), Go</li>
@@ -112,13 +112,13 @@ export default function MissionSimulator() {
       </div>
 
       <div className="space-y-3 pt-4">
-        <h3 className="text-xl font-bold text-blue-300">Future Work</h3>
+        <h3>Future Work</h3>
         <ul className="list-disc list-inside space-y-1">
           <li>Add orbital parameter inputs for more complex transfers</li>
           <li>Incorporate burn inaccuracy and error modeling</li>
           <li>Expand to support multi-satellite and interplanetary missions</li>
         </ul>
       </div>
-    </div>
+    </article>
   );
 }

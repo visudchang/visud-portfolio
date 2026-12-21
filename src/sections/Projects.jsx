@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const projects = [
   {
     title: "Mission Simulator",
@@ -26,32 +28,20 @@ const projects = [
   },
 ];
 
-export default function Projects() {
+export default function Projects({ embedded = false }) {
+  const Heading = embedded ? "h2" : "h1";
   return (
-    <div className="min-h-screen bg-zinc-900 text-white px-6 py-20">
-      <div className="max-w-7xl mx-auto">
-        <h1 className="text-4xl font-bold text-blue-300 mb-12 text-center">Projects</h1>
-        
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-          {projects.map((project, index) => (
-            <a
-              key={index}
-              href={project.link}
-              className="bg-zinc-800 rounded-xl overflow-hidden shadow-lg hover:shadow-blue-500/40 hover:scale-105 transition transform duration-300"
-            >
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-48 object-cover"
-              />
-              <div className="p-4">
-                <h2 className="text-xl font-semibold text-blue-200">{project.title}</h2>
-                <p className="text-zinc-300 text-sm mt-2">{project.description}</p>
-              </div>
-            </a>
-          ))}
-        </div>
-      </div>
-    </div>
+    <section id="projects" className="paper">
+      <Heading>Projects</Heading>
+      {projects.map(({ title, description, link, image }) => (
+        <Link key={link} to={link} className="project">
+          <div>
+            <h3>{title} <span aria-hidden="true">↗</span></h3>
+            <p>{description}</p>
+          </div>
+          <figure><img src={image} alt={title} loading="lazy" /></figure>
+        </Link>
+      ))}
+    </section>
   );
 }
