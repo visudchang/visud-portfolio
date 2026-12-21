@@ -1,20 +1,33 @@
+import DocumentPreview from "../DocumentPreview";
+
 export default function MAESTRO() {
   return (
     <article className="paper">
-      <h1>
-        MAESTRO: Mars Airfield Evaluation and Survey Tool for Rotorcraft Operations
+      <h1 className="maestro-title">
+        MAESTRO{" "}
+        <span>Mars Airfield Evaluation and Survey Tool for Rotorcraft Operations</span>
       </h1>
-      <p>
-        These slides showcase my work on MAESTRO, a mission planning tool I developed during my internship at NASA Ames for future Mars rotorcraft missions. Built using Python, Dash, and Plotly, MAESTRO analyzes HiRISE topographic data to identify safe landing zones, evaluate terrain constraints, and generate viable traversal routes. The tool supports intelligent path planning by visualizing slope, elevation, and landing zone distribution across diverse Martian terrains. This work was presented to leadership at NASA Ames and is part of ongoing efforts to enable more capable, autonomous rotorcraft exploration of the Martian surface.
-      </p>
-
-      <div className="w-full">
-        <iframe
-          src="/MAESTRO Presentation.pdf"
-          title="MAESTRO Presentation"
-          className="w-full h-[600px]"
+      <div className="maestro-intro">
+        <p>
+          These slides showcase my work on MAESTRO, a mission planning tool I developed during my internship at NASA Ames for future Mars rotorcraft missions. Built using Python, Dash, and Plotly, MAESTRO analyzes HiRISE topographic data to identify safe landing zones, evaluate terrain constraints, and generate viable traversal routes. The tool supports intelligent path planning by visualizing slope, elevation, and landing zone distribution across diverse Martian terrains. This work was presented to leadership at NASA Ames and is part of ongoing efforts to enable more capable, autonomous rotorcraft exploration of the Martian surface.
+        </p>
+        <img
+          src="/ingenuity.webp"
+          alt="Ingenuity Mars helicopter"
+          width="1000"
+          height="562"
         />
       </div>
+
+      <DocumentPreview name="maestro" title="MAESTRO Presentation" count={18}>
+        <div className="w-full">
+          <iframe
+            src="/MAESTRO Presentation.pdf#view=Fit"
+            title="MAESTRO Presentation"
+            className="maestro-slides"
+          />
+        </div>
+      </DocumentPreview>
 
       <div className="flex justify-center">
         <a
@@ -27,17 +40,27 @@ export default function MAESTRO() {
       </div>
 
       <div className="pt-8 space-y-2 text-center">
-        <h3 className="text-xl text-blue-300 font-semibold">
+        <h3 className="font-semibold">
           Research Poster Presented at NASA Ames
         </h3>
-        <img
-          src="/final poster.jpg"
-          alt="Poster summary of MAESTRO"
-          className="w-full max-w-6xl mx-auto"
-        />
+        <div className="media-frame overflow-hidden">
+          <img
+            src="/final poster.jpg"
+            alt="Poster summary of MAESTRO"
+            width="1650"
+            height="1275"
+            className="maestro-poster"
+          />
+        </div>
       </div>
 
-      <div className="text-center pt-6">
+      <div className="flex justify-center">
+        <a href="/MAESTRO-Poster.pdf" download>
+          Download Poster (PDF)
+        </a>
+      </div>
+
+      <div className="text-center">
         <p>
           The source code can be accessed{" "}
           <a

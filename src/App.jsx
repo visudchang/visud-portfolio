@@ -16,7 +16,6 @@ function Navbar() {
   return (
     <nav aria-label="Main">
       <Link className="brand" to="/">
-        <img src="/me.jpg" alt="" />
         Visud Chang
       </Link>
       <div>
@@ -33,13 +32,26 @@ function Home() {
   return (
     <>
       <header className="hero">
-        <h1>Hi, I'm <br />Visud.</h1>
+        <div className="intro">
+          <h1><span>Hi, I'm</span>{' '}<span>Visud.</span></h1>
+          <div className="headshot">
+            <img src="/me.jpg" alt="Visud Chang" />
+          </div>
+        </div>
         <p>
           I’m a student at <span className="font-semibold">UC Berkeley</span> majoring in Aerospace Engineering, with a minor in Electrical Engineering and Computer Science.
           I’m from <span className="font-semibold">Long Beach, California</span>, and I’m passionate about mission control, operations, and the systems that make spaceflight possible.
         </p>
         <a href="#projects">Projects <span aria-hidden="true">↓</span></a>
       </header>
+      <section className="experience" aria-label="Experience">
+        <h2><Link to="/about">Experience <span aria-hidden="true">↗</span></Link></h2>
+        <ul>
+          <li><h3>Vast</h3>Mission Operations</li>
+          <li><h3>NASA Ames</h3>Mission Design</li>
+          <li><h3>UC Berkeley Space Sciences Laboratory</h3>Planetary Research</li>
+        </ul>
+      </section>
       <Projects embedded />
     </>
   )

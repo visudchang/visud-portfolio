@@ -26,6 +26,7 @@ export default function About() {
         {/* Portrait — now second */}
         <div className="portrait">
           <img
+            className="media-frame"
             src="/about image.jpg"
             alt="Visud Chang"
           />

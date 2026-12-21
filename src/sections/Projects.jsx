@@ -8,12 +8,6 @@ const projects = [
     image: "/mission-sim cover.png",
   },
   {
-    title: "Regenerative Rocket Engine",
-    description: "CAD + thermal-fluid simulations of a regen-cooled rocket engine.",
-    link: "/projects/rocket-engine",
-    image: "/rocketbackground.jpg",
-  },
-  {
     title: "MAESTRO: Mars Rotorcraft Planner",
     description: "NASA Ames tool for intelligent Mars terrain analysis and path planning.",
     link: "/projects/MAESTRO",
@@ -25,6 +19,12 @@ const projects = [
       "Comparing Hubble and James Webb observations to map winds in Jupiter’s Oval BA vortex.",
     link: "/projects/jupiter-velocity-fields",
     image: "/jupiter-velocity-fields-cover.jpeg",
+  },
+  {
+    title: "Regenerative Rocket Engine",
+    description: "CAD + thermal-fluid simulations of a regen-cooled rocket engine.",
+    link: "/projects/rocket-engine",
+    image: "/rocketbackground.jpg",
   },
 ];
 
@@ -39,7 +39,7 @@ export default function Projects({ embedded = false }) {
             <h3>{title} <span aria-hidden="true">↗</span></h3>
             <p>{description}</p>
           </div>
-          <figure><img src={image} alt={title} loading="lazy" /></figure>
+          <figure className="media-frame"><img src={image} alt={title} loading="lazy" /></figure>
         </Link>
       ))}
     </section>

@@ -11,11 +11,11 @@ export default function Contact() {
         </p>
 
         <div>
-          <p>
+          <p className="contact-links">
             <a href="mailto:visudchang@gmail.com">
               visudchang@gmail.com
             </a>{" "}
-            |{" "}
+            <span aria-hidden="true">|</span>{" "}
             <a href="tel:+15629128502">
               +1 (562) 912-8502
             </a>

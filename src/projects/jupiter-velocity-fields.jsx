@@ -14,20 +14,16 @@ export default function JupiterVelocityFields() {
         Conference.
       </p>
 
-      <div className="w-full">
-        <iframe
-          src={posterUrl}
-          title="Jupiter Velocity Fields Research Poster"
-          className="w-full h-[600px]"
-        />
-      </div>
+      <img
+        src="/jupiter-agu-poster.png"
+        alt="AGU research poster comparing wind speeds and circulation in Jupiter’s Oval BA vortex using Hubble and James Webb observations"
+        width="3168"
+        height="2592"
+        className="media-frame h-auto"
+      />
 
       <div className="flex justify-center">
-        <a
-          href={posterUrl}
-          download
-
-        >
+        <a href={posterUrl} download>
           Download Poster (PDF)
         </a>
       </div>

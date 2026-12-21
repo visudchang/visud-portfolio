@@ -1,3 +1,5 @@
+import DocumentPreview from "../DocumentPreview";
+
 export default function Resume() {
   return (
     <div
@@ -24,13 +26,16 @@ export default function Resume() {
         </div>
 
         {/* Resume PDF on the Right */}
-        <div className="preview">
-          <embed
-            src="/Visud Chang Academic Resume.pdf#toolbar=0&navpanes=0&scrollbar=0&zoom=65"
-            type="application/pdf"
-            className="w-full h-full"
-          />
-        </div>
+        <DocumentPreview name="resume" title="Academic resume" count={2}>
+          <div className="preview media-frame">
+            <embed
+              src="/Visud Chang Academic Resume.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+              title="Academic resume"
+              type="application/pdf"
+              className="w-full h-full"
+            />
+          </div>
+        </DocumentPreview>
 
       </div>
     </div>
