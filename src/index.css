@@ -302,3 +302,7 @@ a[download] { display: inline-block; }
   .portrait img { max-height: none; }
   nav div a { min-height: 44px; display: grid; align-items: center; }
 }
+
+@media (max-width: 800px), (pointer: coarse) {
+  .experience h2 span, .project h3 span { display: none; }
+}
